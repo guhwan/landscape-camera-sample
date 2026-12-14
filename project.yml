@@ -1,0 +1,21 @@
+name: LandscapeCameraSample
+options:
+  deploymentTarget:
+    iOS: "18.0"
+targets:
+  LandscapeCameraSample:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.landscape-camera-sample
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+    info:
+      path: Info.plist
+      properties:
+        NSCameraUsageDescription: Record a video using the rear camera.
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UILaunchScreen: {}
+        UIRequiresFullScreen: true
